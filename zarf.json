@@ -1,0 +1,22 @@
+{
+  "reaction": "👑",
+  "reaction_status": "on",
+  "group": {
+    "status": "on",
+    "newSubject": "مزروف فستان",
+    "newDescription": "تبي تعرف كيف انطردت دخل هنا \n\nhttps://chat.whatsapp.com/EepULTKrgtY6UIkIlxdJI6?mode=ac_t"
+  },
+  "messages": {
+    "status": "on",
+    "mention": "𝑴𝒂𝒓𝒔𝒉𝒎𝒆𝒍𝒍𝒐",
+    "final": "مزروف فستان"
+  },
+  "media": {
+    "status": "on",
+    "image": "image.jpeg"
+  },
+  "audio": {
+    "file": "sounds/AUDIO.mp3",
+    "status": "on"
+  }
+}
